@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try a sample youth soccer registration and choose a training program for ages U8–U15.">
+  <title>Registration | Youth Soccer Training and Development</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">Youth Soccer Training and Development</a>
+
+    <nav aria-label="Primary navigation">
+      <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>
+        Menu
+      </button>
+
+      <ul class="nav-list" id="primary-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="register.html" aria-current="page">Registration</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <h1>Sample soccer registration</h1>
+    <p>Choose a training program for a sample player ages U8–U15. This classroom demo uses fictional information only.</p>
+    <p><a href="training.html#data-table">Compare age groups and training programs</a> before making your choice.</p>
+
+    <form class="demo-form" action="register.html#registration-complete" method="get">
+      <fieldset>
+        <legend>Training program (required)</legend>
+
+        <label class="choice" for="fundamentals">
+          <input id="fundamentals" type="radio" name="training_program" value="fundamentals" required>
+          Fundamentals (U8–U10)
+        </label>
+
+        <label class="choice" for="skill-development">
+          <input id="skill-development" type="radio" name="training_program" value="skill-development" required>
+          Skill Development (U11–U12)
+        </label>
+
+        <label class="choice" for="advanced-training">
+          <input id="advanced-training" type="radio" name="training_program" value="advanced" required>
+          Advanced Training (U13–U15)
+        </label>
+      </fieldset>
+
+      <div class="field">
+        <label for="email">Sample parent or guardian email (required)</label>
+        <p class="help" id="email-help">Use a fictional address such as parent@example.com. Include an @ symbol and a domain.</p>
+        <!-- Leave the email unnamed so the GET request carries only the selected program. -->
+        <input id="email" type="email" aria-describedby="email-help" autocomplete="off" spellcheck="false" required>
+      </div>
+
+      <button class="button" type="submit">Complete sample registration</button>
+    </form>
+
+    <section class="demo-result" id="registration-complete" tabindex="-1" aria-labelledby="completion-title">
+      <h2 id="completion-title">Sample registration complete</h2>
+      <p>The form accepted your sample entries. This completes the classroom exercise.</p>
+      <p><a href="register.html#main">Try another sample registration</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Youth Soccer Training and Development.</p>
+    <p>Student website prototype. Registration is for demonstration only.</p>
+  </footer>
+
+</body>
+
+</html>
