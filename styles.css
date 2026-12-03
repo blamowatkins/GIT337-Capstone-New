@@ -434,3 +434,41 @@ footer {
   border-block-start: 1px solid var(--border);
   color: var(--muted);
 }
+
+@media (min-width: 46rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  }
+
+  .story-layout {
+    grid-template-columns: 13rem minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 46rem) and (min-height: 38rem) {
+  .story-guide {
+    position: sticky;
+    inset-block-start: 1rem;
+    z-index: var(--layer-sticky);
+  }
+}
+
+/* Keep this threshold in sync with navigation.js. */
+@media (min-width: 57rem) {
+  .site-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .nav-list, .js .nav-list[data-open] {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+}
+
+/* Smooth movement helps orient readers following the story's section links. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
